@@ -1,12 +1,12 @@
-Banking Prediction Using Deep Learning
+<h1>Banking Prediction Using Deep Learning</h1>
 
-📌 Project Overview
+<h2>📌 Project Overview</h2>
 
 The Banking Prediction project uses Deep Learning techniques to predict customer behavior based on banking data.
 
 The project uses an Artificial Neural Network (ANN) to learn patterns from customer information and predict whether a customer will subscribe to a bank's term deposit.
 
-🎯 Objectives
+<h2>🎯 Objectives</h2>
 
 Analyze banking customer data.
 
@@ -22,7 +22,7 @@ Train and evaluate the Deep Learning model.
 
 Predict customer subscription.
 
-🛠️ Technologies Used
+<h2>🛠️ Technologies Used</h2>
 
 Python
 
@@ -42,7 +42,7 @@ Keras
 
 Streamlit
 
-🧠 Deep Learning Architecture
+<h2>🧠 Deep Learning Architecture</h2>
 
 The project uses an Artificial Neural Network (ANN).
 
